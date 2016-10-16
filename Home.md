@@ -1,6 +1,6 @@
 ##Welcome to the Wiki
 
-TurtleMiner should be a mod for Minetest that has similar ideas like the mod "ComputerCraftEDU" for Minecraft. See http://computercraftedu.com/
+TurtleMiner should be a mod for Minetest that has similar ideas like the mod "ComputerCraftEDU" for Minecraft. See http://computercraftedu.com/ and specially the trailer-video https://www.youtube.com/watch?v=5KwAr2gqgXg
 
 ###General ideas for the mod
 In my opinion a mod to let young users start with programming inside Minetest should offer the following steps, like they are realized in ComputerCraftEDU :
