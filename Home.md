@@ -4,6 +4,7 @@ TurtleMiner should be a mod for Minetest that has similar ideas like the mod "Co
 
 ###General ideas for the mod
 In my opinion a mod to let young users start with programming inside Minetest should offer the following steps, like they are realized in ComputerCraftEDU :
+
 1. Customize you turtle to have a relationship to your turtle. Change the color and fit it out with some funny accessories.
 
 2. Have a remote control, connect it with your turtle and move the turtle around by clicking on some buttons that stands for the basic actions of the turtle like movement (forward, backward, up, down), turn around (90° right or left), take a block (only in front of the turtle??), put a block (only in front of the turtle??).
