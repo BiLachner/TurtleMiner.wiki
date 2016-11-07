@@ -6,9 +6,10 @@ Gehen wir davon aus, dass
 
 **Die erste Turtle kann nur Bewegungen durchführen, wie vorwärts, rückwärts, hoch, runter, rechts bzw. links drehen.**
 
+Ideen für eine Pacours:
+* Man muss ich in die Turtle hineinversetzen können und die Bewegung von ihrem Blick sehen
 
 
-
-*2. Turtle**
+**2. Turtle**
 
 **Die Turtle kann graben und Erde setzen**
