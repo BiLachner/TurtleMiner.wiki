@@ -1,9 +1,17 @@
 TurtleMiner provides a public API for registering, interacting with, controlling, and tracking turtles.
 
-## Formspec Handling
-**Usage:** `turtleminer.show_formspec(name, pos, formname, params)`
+## Formspecs
+There are two main formspecs each with their own functions and are used for the same turtles at different stages.
 
-Formspecs can easily be shown, as not many parameters are required. `name` is the name of the player to which the formspec should be shown, `pos` is the position of the turtle (**not** the player), and `formname` is the name of the form to show. `params` is an optional parameter, not required for showing every formspec, and only option for the `set_name` formspec. When provided, the name field from the `set_name` formspec will be preset.
+### Naming Formspec
+**Func:** `turtleminer.show_naming_formspec(name, t_id)`
+
+Show the naming formspec to allow a player to name the turtle. `t_id` must be the ID of a valid turtle, otherwise when the player submits a name, the operation will fail and send send the player a message in chat. The formspec uses this ID provided to recognize the turtle when parameters are received back.
+
+### Main Formspec
+**Func:** `turtleminer.show_main_formspec(name, pos)`
+
+Show the main formspec allowing a player to interact with the turtle. This is the formspec used for all turtles, and requires the player `name` (i.e. `playerobject:get_player_name()`) to which the form must be shown, and the `pos` (i.e. position) of the turtle (**note**: not the `t_id`).
 
 ## Registering Turtles
 **Usage:** 
